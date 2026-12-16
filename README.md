@@ -17,6 +17,10 @@ Love You 3000 is a small local app with a hand-built knowledge base covering eve
 
 Little touches: every question adds a heart to the counter on the composer, with surprise notes along the way and a special message at **3000**. FRIDAY waves, thinks and blushes (tap her). Say "love you 3000" and see what happens. There's also 🌙 **theater mode** for watching in the dark and a **spoiler shield** that blurs story beats until tapped.
 
+![Landing page](screenshots/home.png)
+
+<p><img src="screenshots/ask.png" width="68%" alt="Ask screen"> <img src="screenshots/phone.png" width="28%" alt="On a phone"></p>
+
 ## Quick start
 
 ```bash
