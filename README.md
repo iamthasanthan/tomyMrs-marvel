@@ -45,6 +45,14 @@ Then open **http://localhost:3000**. That's it.
 
 No Node? Double-click `public/index.html`. The offline brain works straight from the file; only the AI brain needs the server.
 
+### One-file export
+
+```bash
+npm run export
+```
+
+This writes `dist/love-you-3000.html`, a single file with everything inside. Send it to her phone or laptop and she just opens it, with no Node and no server needed (the AI brain still needs the server).
+
 ### Use it on her phone
 
 Run the server so other devices on your Wi-Fi can reach it, then open `http://<your-computer's-IP>:3000` on the phone:

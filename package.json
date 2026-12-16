@@ -8,9 +8,12 @@
     "start": "node server.js",
     "train": "node scripts/train.js",
     "test": "node scripts/test.js",
-    "ask": "node scripts/ask.js"
+    "ask": "node scripts/ask.js",
+    "export": "node scripts/export.js"
   },
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "optionalDependencies": {
     "@anthropic-ai/sdk": "latest"
   },
