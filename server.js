@@ -223,7 +223,7 @@ if (require.main === module) {
   server.listen(PORT, HOST, async () => {
     const info = await detectProviders();
     const label = { anthropic: `Claude API (${CLAUDE_MODEL})`, "claude-code": "your Claude account via Claude Code", ollama: `Ollama (${OLLAMA_MODEL}, free & local)` };
-    console.log(`\n  💚 FRIDAY is ready at http://${HOST === "0.0.0.0" ? "localhost" : HOST}:${PORT}\n`);
+    console.log(`\n  💗 Love You 3000 (FRIDAY) is ready at http://${HOST === "0.0.0.0" ? "localhost" : HOST}:${PORT}\n`);
     console.log(`  AI brain for extra questions: ${info.active ? label[info.active] : "off (the offline Marvel brain still answers everything in its files)"}`);
     if (!info.active) console.log("  To turn it on, see 'AI brain' in README.md.\n");
   });

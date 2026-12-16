@@ -1,7 +1,7 @@
 {
-  "name": "friday-marvel-guide",
+  "name": "love-you-3000",
   "version": "1.0.0",
-  "description": "FRIDAY: a fun, offline-first Marvel guide that answers any question before and during Avengers: Doomsday.",
+  "description": "Love You 3000: a fun, offline-first Marvel guide that answers any question before and during Avengers: Doomsday.",
   "main": "server.js",
   "private": true,
   "scripts": {

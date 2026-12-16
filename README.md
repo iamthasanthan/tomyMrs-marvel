@@ -1,20 +1,31 @@
-# 💚 FRIDAY: your Marvel guide for Avengers: Doomsday
+# 💗 Love You 3000
 
-Watching **Avengers: Doomsday** (December 18, 2026) and wondering *"wait, who is that?"* every five minutes? Ask FRIDAY.
+**A Marvel guide made for my M, for Avengers: Doomsday.**
 
-FRIDAY is a small local app with a hand-built knowledge base covering everything in the Marvel Cinematic Universe before Doomsday: **163 characters, 39 movies, 21 shows and specials, 32 lore concepts**, plus a Doomsday survival guide. It answers in plain, fun language, understands typos and follow-ups ("is he alive?"), and works completely offline. If you connect an AI brain, it also handles the weird, creative, off-script questions.
+Watching **Avengers: Doomsday** (December 18, 2026) and wondering *"wait, who is that?"* every five minutes? Ask FRIDAY, the little pixel robot who lives in this app.
+
+Love You 3000 is a small local app with a hand-built knowledge base covering everything in the Marvel Cinematic Universe before Doomsday: **163 characters, 39 movies, 21 shows and specials, 32 lore concepts**, plus a Doomsday survival guide. It answers in plain, fun language, understands typos and follow-ups ("is he alive?"), and works completely offline. If you connect an AI brain, it also handles the weird, creative, off-script questions.
 
 | Tab | What it does |
 |---|---|
-| 💬 **Ask** | Chat in normal words. Typos, follow-ups, voice input (on supported browsers). |
+| 🏠 **Home** | The landing page: a pixel-art Tony and Pepper scene (tap it to replay), shortcuts to every section, and the clone command for this repo. |
+| 💬 **Ask** | Chat in normal words. Typos, follow-ups, voice input (on supported browsers). Press **⌘I** or **Ctrl+I** from anywhere to jump to the question box. |
 | 🦸 **Characters** | Search every hero and villain. Filter by "In Doomsday", Avengers, villains, X-Men & Fantastic Four. Tap for powers, key moments and connections. |
 | 💥 **Doomsday** | Countdown, who's who by team, how we got here, and the questions everyone has ("why does Doom look like Tony?"). |
-| 📺 **Watch guide** | A 6-title speed run, the full essentials, release order, story order, and the shows. Tick them off as you watch. |
+| 📺 **Watch** | A 6-title speed run, the full essentials, release order, story order, and the shows. Tick them off as you watch. |
 | 🧠 **Quiz** | 10 random questions with cute score messages. |
 
-Extras: 🌙 **theater mode** (dim, for watching in the dark), a **spoiler shield** that blurs story beats until tapped, and it greets her by name.
+Little touches: every question adds a heart to the counter on the composer, with surprise notes along the way and a special message at **3000**. FRIDAY waves, thinks and blushes (tap her). Say "love you 3000" and see what happens. There's also 🌙 **theater mode** for watching in the dark and a **spoiler shield** that blurs story beats until tapped.
 
 ## Quick start
+
+```bash
+git clone https://github.com/iamthasanthan/tomyMrs-marvel.git
+```
+
+```bash
+cd tomyMrs-marvel
+```
 
 You need [Node.js](https://nodejs.org) 18 or newer.
 
@@ -70,10 +81,11 @@ Edit `public/config.js`:
 
 ```js
 window.FRIDAY_CONFIG = {
+  madeFor: "my M",  // the dedication under the logo and on the polaroid
   herName: "",      // she won't be asked her name if you set it
-  fromName: "",     // shows "Made with love by ..." on the welcome card
+  fromName: "",     // shows "Made with love by ..." and signs the love notes
   welcomeNote: "",  // a little note for the first launch
-  tagline: "Your Marvel guide for Avengers: Doomsday"
+  loveNote: ""      // the message she gets when the heart counter hits 3000
 };
 ```
 

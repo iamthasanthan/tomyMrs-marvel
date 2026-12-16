@@ -449,11 +449,11 @@
       let body = "";
       switch (field) {
         case "actor": body = `<p>🎬 <b>${esc(c.name)}</b> is played by <b>${esc(c.actor)}</b>.</p>${c.fun ? `<p class="fun">💡 ${esc(c.fun)}</p>` : ""}`; break;
-        case "powers": body = `<p>⚡ ${esc(c.powers)}</p><p class="meter">Fun power level: ${"🟩".repeat(c.power)}${"⬜".repeat(10 - c.power)} ${c.power}/10</p>`; break;
+        case "powers": body = `<p>⚡ ${esc(c.powers)}</p><p class="meter"><span class="m-label">Fun power level</span><span class="m-bar"><i style="width:${c.power * 10}%"></i></span><b>${c.power}/10</b></p>`; break;
         case "status": body = `<p>📍 ${esc(c.status)}</p>${c.moments && c.moments.length ? `<p><b>How they got here:</b></p><ul>${c.moments.slice(-3).map((m) => `<li>${esc(m)}</li>`).join("")}</ul>` : ""}`; break;
         case "first": body = `<p>🌟 ${esc(first)} first showed up in <b>${esc(c.first)}</b>.</p>`; break;
         case "origin": body = `<p>${esc(c.bio)}</p><p><b>Powers:</b> ${esc(c.powers)}</p>`; break;
-        case "power": body = `<p class="meter">${esc(first)}'s fun power level: ${"🟩".repeat(c.power)}${"⬜".repeat(10 - c.power)} ${c.power}/10</p><p>${esc(c.powers)}</p>`; break;
+        case "power": body = `<p class="meter"><span class="m-label">${esc(first)}'s fun power level</span><span class="m-bar"><i style="width:${c.power * 10}%"></i></span><b>${c.power}/10</b></p><p>${esc(c.powers)}</p>`; break;
         case "rels":
           body = c.rels && c.rels.length
             ? `<ul>${c.rels.map(([id, label]) => { const o = this.byId.get(id); return `<li><b>${esc(o ? o.name : id)}</b>: ${esc(label)}</li>`; }).join("")}</ul>`

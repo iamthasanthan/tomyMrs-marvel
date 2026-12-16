@@ -3,59 +3,185 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0b0b12">
-  <title>FRIDAY · Your Marvel Guide</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💚</text></svg>">
+  <meta name="theme-color" content="#f3f3f1">
+  <title>Love You 3000 · a Marvel guide made for you</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 21s-8.5-5-8.5-11.2A4.8 4.8 0 0 1 12 7a4.8 4.8 0 0 1 8.5 2.8C20.5 16 12 21 12 21z' fill='%23d9587a'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="bg-glow" aria-hidden="true"></div>
+  <!-- line icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M15.5 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c2 .7 3.2 2.5 3.5 5.2"/></symbol>
+      <symbol id="i-burst" viewBox="0 0 24 24"><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4M5.3 5.3l2.8 2.8M15.9 15.9l2.8 2.8M5.3 18.7l2.8-2.8M15.9 8.1l2.8-2.8"/><circle cx="12" cy="12" r="2.2"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="2.5"/><path d="M8 21h8M10.5 8.5l4 2.5-4 2.5z"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3c.6 4.4 2.6 6.4 7 7-4.4.6-6.4 2.6-7 7-.6-4.4-2.6-6.4-7-7 4.4-.6 6.4-2.6 7-7z"/><path d="M19 16.5c.3 1.6 1 2.3 2.5 2.5-1.5.2-2.2.9-2.5 2.5-.3-1.6-1-2.3-2.5-2.5 1.5-.2 2.2-.9 2.5-2.5z"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+      <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+      <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+      <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 7.6 4.2 4.2 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-flow" viewBox="0 0 24 24"><circle cx="6.5" cy="6" r="2.2"/><circle cx="17.5" cy="12" r="2.2"/><circle cx="6.5" cy="18" r="2.2"/><path d="M8.7 6H14a3.5 3.5 0 0 1 0 7h-1M15.3 12H10a3 3 0 0 0 0 6h-1.3"/></symbol>
+      <symbol id="i-diamond" viewBox="0 0 24 24"><path d="M12 3.5 20.5 12 12 20.5 3.5 12z"/></symbol>
+      <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.2V5a1.5 1.5 0 0 1 1.5-1.5h7.2l8.3 8.3a1.5 1.5 0 0 1 0 2.1l-6.4 6.4a1.5 1.5 0 0 1-2.1 0z"/><circle cx="8" cy="8" r="1.3"/></symbol>
+      <symbol id="i-square" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="2"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.5-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .6 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.5"/><path d="M15.5 8.5V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h2.5"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-6H9v6H5.5A1.5 1.5 0 0 1 4 19z"/></symbol>
+      <symbol id="i-quiz" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3a2.6 2.6 0 0 1 5 .9c0 1.8-2.5 2.2-2.5 3.8M12 17.2v.1"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="canvas" aria-hidden="true"></div>
 
   <header class="top">
     <div class="brand">
-      <div class="logo" aria-hidden="true"><span>F</span></div>
-      <div>
-        <h1>FRIDAY</h1>
-        <p class="tagline" id="tagline">Your Marvel guide for Avengers: Doomsday</p>
+      <span class="mark"><svg class="ic"><use href="#i-heart"/></svg></span>
+      <div class="brand-text">
+        <span class="word">Love You 3000</span>
+        <span class="for" id="forLine"><svg class="ic"><use href="#i-heart"/></svg><span id="forName">made for my M</span></span>
       </div>
     </div>
+    <nav class="seg" role="tablist" aria-label="Sections">
+      <button class="seg-btn active" data-tab="home" role="tab"><svg class="ic"><use href="#i-home"/></svg><span>Home</span></button>
+      <button class="seg-btn" data-tab="chat" role="tab"><svg class="ic"><use href="#i-chat"/></svg><span>Ask</span></button>
+      <button class="seg-btn" data-tab="characters" role="tab"><svg class="ic"><use href="#i-users"/></svg><span>Characters</span></button>
+      <button class="seg-btn" data-tab="doomsday" role="tab"><svg class="ic"><use href="#i-burst"/></svg><span>Doomsday</span></button>
+      <button class="seg-btn" data-tab="watch" role="tab"><svg class="ic"><use href="#i-play"/></svg><span>Watch</span></button>
+      <button class="seg-btn" data-tab="quiz" role="tab"><svg class="ic"><use href="#i-quiz"/></svg><span>Quiz</span></button>
+    </nav>
     <div class="top-actions">
-      <span class="pill" id="aiPill" title="AI brain status">🧠 offline brain</span>
-      <button class="icon-btn" id="theaterBtn" title="Theater mode (dim, for watching)">🌙</button>
-      <button class="icon-btn" id="settingsBtn" title="Settings">⚙️</button>
+      <button class="ghost-btn" id="theaterBtn" title="Theater mode, for watching in the dark"><svg class="ic"><use href="#i-moon"/></svg></button>
+      <button class="ghost-btn" id="settingsBtn" title="Settings"><svg class="ic"><use href="#i-gear"/></svg></button>
     </div>
   </header>
 
-  <nav class="tabs" role="tablist">
-    <button class="tab active" data-tab="chat" role="tab">💬 Ask</button>
-    <button class="tab" data-tab="characters" role="tab">🦸 Characters</button>
-    <button class="tab" data-tab="doomsday" role="tab">💥 Doomsday</button>
-    <button class="tab" data-tab="watch" role="tab">📺 Watch guide</button>
-    <button class="tab" data-tab="quiz" role="tab">🧠 Quiz</button>
-  </nav>
-
   <main>
-    <!-- CHAT -->
-    <section class="panel active" id="panel-chat">
+    <!-- HOME -->
+    <section class="panel active" id="panel-home">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><svg class="ic heart"><use href="#i-heart"/></svg> A Marvel guide for Avengers: Doomsday</p>
+          <h1 class="display hero-title">Love You <em>3000</em></h1>
+          <p class="lede">Every hero, every movie, every multiverse twist, explained the moment you wonder. Built with love for movie night, so you never have to whisper "wait, who's that?" again.</p>
+          <div class="hero-cta">
+            <button class="primary" id="startBtn"><svg class="ic"><use href="#i-chat"/></svg>Start asking</button>
+            <button class="chip-btn big-chip" data-goto="doomsday"><svg class="ic"><use href="#i-burst"/></svg>What's Doomsday?</button>
+          </div>
+          <p class="hero-stats" id="heroStats"></p>
+        </div>
+        <figure class="scene-card" id="sceneCard" title="Tap to replay">
+          <svg id="scene" viewBox="0 0 64 34" shape-rendering="crispEdges" aria-label="A tiny armored hero flies in to stand beside Pepper, with hearts floating up"></svg>
+          <figcaption><span class="cap-kicker">Tony &amp; Pepper</span><span>The original "love you 3000" household</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="features">
+        <button class="feature" data-goto="chat"><span class="f-ic"><svg class="ic"><use href="#i-chat"/></svg></span><b>Ask anything</b><span>Who, what, why, and "is he in Doomsday?". Works offline, typos welcome.</span><svg class="ic go"><use href="#i-out"/></svg></button>
+        <button class="feature" data-goto="characters"><span class="f-ic"><svg class="ic"><use href="#i-users"/></svg></span><b>Who's who</b><span>Every hero and villain, with the full story one tap away.</span><svg class="ic go"><use href="#i-out"/></svg></button>
+        <button class="feature" data-goto="watch"><span class="f-ic"><svg class="ic"><use href="#i-play"/></svg></span><b>Movie night plan</b><span>A six-movie speed run, or every film in story order.</span><svg class="ic go"><use href="#i-out"/></svg></button>
+        <button class="feature" data-goto="quiz"><span class="f-ic"><svg class="ic"><use href="#i-quiz"/></svg></span><b>Quiz time</b><span>Ten questions to prove you're Avengers material.</span><svg class="ic go"><use href="#i-out"/></svg></button>
+      </div>
+
+      <div class="repo-card">
+        <div class="repo-head">
+          <span class="repo-ic"><svg class="ic"><use href="#i-github"/></svg></span>
+          <div>
+            <b>Get it on GitHub</b>
+            <span>Open source, runs on your own laptop. No accounts needed.</span>
+          </div>
+          <a class="repo-link" href="https://github.com/iamthasanthan/tomyMrs-marvel/tree/main" target="_blank" rel="noopener">View repo <svg class="ic"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="code-row"><code id="cloneCmd">git clone https://github.com/iamthasanthan/tomyMrs-marvel.git</code><button class="copy" data-copy="cloneCmd" title="Copy"><svg class="ic"><use href="#i-copy"/></svg><span>Copy</span></button></div>
+        <div class="code-row"><code id="runCmd">cd tomyMrs-marvel &amp;&amp; npm start</code><button class="copy" data-copy="runCmd" title="Copy"><svg class="ic"><use href="#i-copy"/></svg><span>Copy</span></button></div>
+        <p class="repo-note">Then open <b>localhost:3000</b>. Fitting port, right? 💗</p>
+      </div>
+    </section>
+    <!-- ASK -->
+    <section class="panel" id="panel-chat">
+      <div class="art-layer" aria-hidden="true">
+        <figure class="art art-doom"><div class="art-inner"><span class="art-kicker">Avengers</span><span class="art-title">Doomsday</span><span class="art-date">XII · XVIII · MMXXVI</span></div></figure>
+        <figure class="art art-land"><div class="art-inner"><span class="art-kicker">Earth-828</span></div></figure>
+        <figure class="art art-knit"><div class="art-inner"><span class="big3000">3000</span><span class="polaroid-note" id="polaroidNote">for my M ♡</span></div></figure>
+      </div>
+
       <div class="chat" id="chat" aria-live="polite"></div>
-      <div class="chips" id="chips"></div>
-      <form class="composer" id="composer" autocomplete="off">
-        <button type="button" class="icon-btn mic" id="micBtn" title="Ask with your voice" hidden>🎙️</button>
-        <input id="input" placeholder="Ask anything… “who is that guy with the metal arm?”" aria-label="Your question">
-        <button class="send" type="submit" aria-label="Send">➤</button>
-      </form>
+
+      <div class="dock">
+        <div class="stack" id="stack">
+          <button class="stack-head" id="stackHead" type="button">
+            <span id="stackTitle">Try asking…</span>
+            <svg class="ic chev"><use href="#i-down"/></svg>
+          </button>
+          <div class="stack-rows" id="stackRows"></div>
+        </div>
+
+        <form class="composer" id="composer" autocomplete="off">
+          <div class="mascot" id="mascot" aria-hidden="true">
+            <svg viewBox="0 0 16 17" shape-rendering="crispEdges">
+              <g class="m-heart"><rect x="10" y="0" width="1" height="1"/><rect x="12" y="0" width="1" height="1"/><rect x="10" y="1" width="3" height="1"/><rect x="11" y="2" width="1" height="1"/></g>
+              <rect class="m-dark" x="11" y="3" width="1" height="2"/>
+              <g class="m-dark">
+                <rect x="4" y="5" width="8" height="1"/><rect x="3" y="6" width="10" height="7"/><rect x="4" y="13" width="8" height="1"/>
+                <rect x="5" y="14" width="1" height="2"/><rect x="10" y="14" width="1" height="2"/><rect x="4" y="16" width="2" height="1"/><rect x="10" y="16" width="2" height="1"/>
+                <rect x="13" y="10" width="1" height="1"/><rect x="14" y="11" width="1" height="1"/>
+              </g>
+              <g class="m-arm m-dark"><rect x="2" y="9" width="1" height="1"/><rect x="1" y="8" width="1" height="1"/><rect x="1" y="7" width="1" height="1"/><rect x="0" y="6" width="1" height="1"/></g>
+              <rect class="m-screen" x="4" y="8" width="8" height="4"/>
+              <g class="m-dots"><rect x="4" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="8" y="6" width="1" height="1"/></g>
+              <g class="m-eyes m-open"><rect x="6" y="9" width="1" height="2"/><rect x="9" y="9" width="1" height="2"/></g>
+              <g class="m-eyes m-happy"><rect x="5" y="10" width="1" height="1"/><rect x="6" y="9" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="9" y="9" width="1" height="1"/><rect x="10" y="10" width="1" height="1"/></g>
+              <g class="m-eyes m-think"><rect x="7" y="9" width="1" height="1"/><rect x="10" y="9" width="1" height="1"/></g>
+              <g class="m-blush"><rect x="4" y="11" width="1" height="1"/><rect x="11" y="11" width="1" height="1"/></g>
+            </svg>
+          </div>
+          <span class="keys" title="Press ⌘I or Ctrl+I to ask"><kbd id="modKey">⌘</kbd><kbd>I</kbd></span>
+          <textarea id="input" rows="2" placeholder="Ask FRIDAY" aria-label="Your question"></textarea>
+          <div class="comp-chips">
+            <button type="button" class="chip-btn" id="modeChip" title="When to use the AI brain"><svg class="ic"><use href="#i-square"/></svg><span id="modeLabel">Auto</span></button>
+            <button type="button" class="chip-btn" id="brainChip" title="Which brain is answering"><svg class="ic"><use href="#i-diamond"/></svg><span id="brainLabel">Offline brain</span></button>
+            <button type="button" class="chip-btn" id="spoilerChip" title="Spoiler shield"><svg class="ic"><use href="#i-tag"/></svg><span id="spoilerLabel">Spoilers on</span></button>
+          </div>
+          <div class="comp-bar">
+            <button type="button" class="attach" id="micBtn" hidden><svg class="ic"><use href="#i-mic"/></svg><span>Speak</span></button>
+            <span class="attach muted" id="micFallback"><svg class="ic"><use href="#i-heart"/></svg><span id="sweetLine">Ask me anything, love</span></span>
+            <div class="comp-right">
+              <div class="tool-pair">
+                <button type="button" class="tool" id="quizTool" title="Quiz me"><svg class="ic"><use href="#i-quiz"/></svg></button>
+                <button type="button" class="tool on" id="factTool" title="Fun fact"><svg class="ic"><use href="#i-spark"/></svg></button>
+              </div>
+              <button type="button" class="counter" id="counter" title="Hearts so far, on the way to 3000"><svg class="ic"><use href="#i-heart"/></svg><span id="counterNum">0</span></button>
+              <button class="send" type="submit" aria-label="Send"><svg class="ic"><use href="#i-up"/></svg></button>
+            </div>
+          </div>
+        </form>
+      </div>
     </section>
 
     <!-- CHARACTERS -->
     <section class="panel" id="panel-characters">
+      <div class="page-head">
+        <h2 class="display">Who's who</h2>
+        <p class="lede">Every hero and villain you might meet. Tap anyone for the full story.</p>
+      </div>
       <div class="toolbar">
-        <input id="charSearch" placeholder="Search heroes, villains, actors…" aria-label="Search characters">
+        <label class="search"><svg class="ic"><use href="#i-search"/></svg><input id="charSearch" placeholder="Search heroes, villains, actors" aria-label="Search characters"></label>
         <div class="filters" id="charFilters">
           <button class="filter active" data-f="all">All</button>
           <button class="filter" data-f="doomsday">In Doomsday</button>
           <button class="filter" data-f="avengers">Avengers</button>
           <button class="filter" data-f="villain">Villains</button>
-          <button class="filter" data-f="xmen">X-Men & FF</button>
+          <button class="filter" data-f="xmen">X-Men &amp; FF</button>
         </div>
       </div>
       <div class="grid" id="charGrid"></div>
@@ -63,48 +189,63 @@
 
     <!-- DOOMSDAY -->
     <section class="panel" id="panel-doomsday">
-      <div class="hero-card">
-        <div class="countdown" id="countdown"></div>
-        <h2>Avengers: Doomsday</h2>
-        <p id="ddOverview"></p>
+      <div class="poster">
+        <div class="poster-art" aria-hidden="true"></div>
+        <div class="poster-body">
+          <span class="countdown" id="countdown"></span>
+          <h2 class="display big">Avengers: <em>Doomsday</em></h2>
+          <p id="ddOverview"></p>
+        </div>
       </div>
-      <h3 class="section-title">Who's who in the movie</h3>
-      <div id="ddTeams"></div>
-      <h3 class="section-title">How we got here</h3>
-      <ol class="setup" id="ddSetup"></ol>
-      <h3 class="section-title">Questions you'll probably have</h3>
-      <div id="ddFaq"></div>
+      <div class="glass-section">
+        <div class="glass-head"><span>Who's in the movie</span></div>
+        <div id="ddTeams"></div>
+      </div>
+      <div class="glass-section">
+        <div class="glass-head"><span>How we got here</span></div>
+        <ol class="setup" id="ddSetup"></ol>
+      </div>
+      <div class="glass-section">
+        <div class="glass-head"><span>Questions you'll probably have</span></div>
+        <div id="ddFaq"></div>
+      </div>
     </section>
 
-    <!-- WATCH GUIDE -->
+    <!-- WATCH -->
     <section class="panel" id="panel-watch">
-      <div class="filters" id="watchFilters">
-        <button class="filter active" data-w="speed">⚡ Speed run</button>
-        <button class="filter" data-w="essential">⭐ Essentials</button>
-        <button class="filter" data-w="release">🎞️ Release order</button>
-        <button class="filter" data-w="chrono">🧭 Story order</button>
-        <button class="filter" data-w="shows">📺 Shows</button>
+      <div class="page-head">
+        <h2 class="display">Movie night plan</h2>
+        <p class="lede" id="watchNote"></p>
       </div>
-      <p class="small" id="watchNote"></p>
-      <div class="watch-list" id="watchList"></div>
+      <div class="filters" id="watchFilters">
+        <button class="filter active" data-w="speed">Speed run</button>
+        <button class="filter" data-w="essential">Essentials</button>
+        <button class="filter" data-w="release">Release order</button>
+        <button class="filter" data-w="chrono">Story order</button>
+        <button class="filter" data-w="shows">Shows</button>
+      </div>
+      <div class="glass-list" id="watchList"></div>
     </section>
 
     <!-- QUIZ -->
     <section class="panel" id="panel-quiz">
+      <div class="page-head">
+        <h2 class="display">How Marvel are you?</h2>
+        <p class="lede">Ten questions. No pressure. Okay, a little pressure.</p>
+      </div>
       <div class="quiz-box" id="quizBox"></div>
     </section>
   </main>
 
-  <!-- detail / settings dialogs -->
-  <dialog id="detail"><button class="close" data-close>✕</button><div id="detailBody"></div></dialog>
+  <dialog id="detail" class="glass-dialog"><button class="close" data-close aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button><div id="detailBody"></div></dialog>
 
-  <dialog id="settings">
-    <button class="close" data-close>✕</button>
-    <h2>Settings</h2>
+  <dialog id="settings" class="glass-dialog">
+    <button class="close" data-close aria-label="Close"><svg class="ic"><use href="#i-x"/></svg></button>
+    <h2 class="display">Settings</h2>
     <label>What should I call you?
       <input id="nameInput" maxlength="30" placeholder="Your name">
     </label>
-    <label>AI brain (for questions beyond my files)
+    <label>AI brain, for questions beyond my files
       <select id="aiMode">
         <option value="auto">Auto: only when my files don't know</option>
         <option value="always">Always: AI writes every answer, using my files</option>
@@ -112,20 +253,19 @@
       </select>
     </label>
     <p class="small" id="aiStatus"></p>
-    <label class="row"><input type="checkbox" id="spoilerSafe"> Spoiler shield: blur key story moments until tapped</label>
+    <label class="row"><input type="checkbox" id="spoilerSafe"> Spoiler shield: blur story moments until tapped</label>
     <button class="primary" id="saveSettings">Save</button>
   </dialog>
 
-  <dialog id="welcome">
-    <div class="welcome-inner">
-      <div class="logo big" aria-hidden="true"><span>F</span></div>
-      <h2 id="welcomeTitle">Hi, I'm FRIDAY 💚</h2>
-      <p id="welcomeNote">Your personal Marvel guide. Ask me anything about any character, movie, or multiverse madness before (or during) Avengers: Doomsday.</p>
-      <label>What should I call you?
-        <input id="welcomeName" maxlength="30" placeholder="Your name">
-      </label>
-      <button class="primary" id="welcomeGo">Let's go! ✨</button>
-    </div>
+  <dialog id="welcome" class="glass-dialog welcome">
+    <div class="welcome-art" aria-hidden="true"><span class="mark big"><svg class="ic"><use href="#i-heart"/></svg></span></div>
+    <p class="kicker">Love You 3000</p>
+    <h2 class="display" id="welcomeTitle">Hi, I'm FRIDAY</h2>
+    <p id="welcomeNote">Someone who loves you 3000 made me, so movie night never gets confusing. Ask me about any Marvel character, movie or multiverse madness, before or during Avengers: Doomsday.</p>
+    <label>What should I call you?
+      <input id="welcomeName" maxlength="30" placeholder="Your name">
+    </label>
+    <button class="primary" id="welcomeGo">Let's go</button>
   </dialog>
 
   <script src="config.js"></script>
