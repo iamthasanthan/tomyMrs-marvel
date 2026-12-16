@@ -1,0 +1,16 @@
+{
+  "_about": "Example phrasings per intent. `npm run train` turns these into public/data/model.js (a Naive Bayes classifier). Add your own phrasings and retrain to make FRIDAY smarter.",
+  "who": ["who is this", "who is that guy", "tell me about her", "who's the one in green", "what's his deal", "i don't know who this is", "remind me who she is", "explain this character", "who even is that", "describe him", "what's her story", "give me a rundown on him", "background on her"],
+  "powers": ["what can he do", "what are her abilities", "how strong is she", "is he strong", "what powers does she have", "can he fly", "what's his superpower", "how does her magic work", "what are his weaknesses", "can she beat anyone", "what weapon does he use", "does she have powers"],
+  "alive": ["is he alive", "is she dead", "did he die", "wasn't she killed", "how is he back", "i thought he died", "what happened to her", "where is he now", "is she still around", "what's she doing these days", "did they survive", "how did she come back"],
+  "actor": ["who plays him", "which actor is that", "who's the actress", "what's the actor's name", "who played her", "isn't that the guy from stranger things", "who is the actor"],
+  "relation": ["how are they related", "are they siblings", "are they dating", "is that his dad", "are they friends", "are they enemies", "is she his sister", "are they married", "do they know each other", "what's their relationship"],
+  "plot": ["what happens in it", "what's the movie about", "summarize the movie", "recap the story", "what's the plot", "explain the ending", "what happened in that one", "give me the story", "i missed that movie what happened"],
+  "postcredits": ["is there an end scene", "should we stay after the movie", "what was the scene after", "what's the extra scene", "anything after the credits"],
+  "watchorder": ["what order do i watch them", "which ones should i see first", "where do i start", "how do i catch up", "what's required viewing", "do i need to see everything", "which movies matter"],
+  "first": ["when did he first show up", "what movie was she introduced in", "where did we first see him", "her first movie", "his debut"],
+  "compare": ["who would win", "who is stronger", "could she beat him", "who is the most powerful", "which one is stronger", "who's the strongest avenger"],
+  "quiz": ["quiz me", "test my knowledge", "ask me a question", "let's play trivia", "give me a challenge"],
+  "funfact": ["tell me something cool", "random fact", "surprise me", "fun fact please", "something interesting"],
+  "doomsday": ["what's the new movie about", "what is the plot of the new avengers", "is he in the new movie", "will she be in the new avengers film", "what do we know about the new movie"]
+}

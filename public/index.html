@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b12">
+  <title>FRIDAY · Your Marvel Guide</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💚</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="top">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"><span>F</span></div>
+      <div>
+        <h1>FRIDAY</h1>
+        <p class="tagline" id="tagline">Your Marvel guide for Avengers: Doomsday</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span class="pill" id="aiPill" title="AI brain status">🧠 offline brain</span>
+      <button class="icon-btn" id="theaterBtn" title="Theater mode (dim, for watching)">🌙</button>
+      <button class="icon-btn" id="settingsBtn" title="Settings">⚙️</button>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="chat" role="tab">💬 Ask</button>
+    <button class="tab" data-tab="characters" role="tab">🦸 Characters</button>
+    <button class="tab" data-tab="doomsday" role="tab">💥 Doomsday</button>
+    <button class="tab" data-tab="watch" role="tab">📺 Watch guide</button>
+    <button class="tab" data-tab="quiz" role="tab">🧠 Quiz</button>
+  </nav>
+
+  <main>
+    <!-- CHAT -->
+    <section class="panel active" id="panel-chat">
+      <div class="chat" id="chat" aria-live="polite"></div>
+      <div class="chips" id="chips"></div>
+      <form class="composer" id="composer" autocomplete="off">
+        <button type="button" class="icon-btn mic" id="micBtn" title="Ask with your voice" hidden>🎙️</button>
+        <input id="input" placeholder="Ask anything… “who is that guy with the metal arm?”" aria-label="Your question">
+        <button class="send" type="submit" aria-label="Send">➤</button>
+      </form>
+    </section>
+
+    <!-- CHARACTERS -->
+    <section class="panel" id="panel-characters">
+      <div class="toolbar">
+        <input id="charSearch" placeholder="Search heroes, villains, actors…" aria-label="Search characters">
+        <div class="filters" id="charFilters">
+          <button class="filter active" data-f="all">All</button>
+          <button class="filter" data-f="doomsday">In Doomsday</button>
+          <button class="filter" data-f="avengers">Avengers</button>
+          <button class="filter" data-f="villain">Villains</button>
+          <button class="filter" data-f="xmen">X-Men & FF</button>
+        </div>
+      </div>
+      <div class="grid" id="charGrid"></div>
+    </section>
+
+    <!-- DOOMSDAY -->
+    <section class="panel" id="panel-doomsday">
+      <div class="hero-card">
+        <div class="countdown" id="countdown"></div>
+        <h2>Avengers: Doomsday</h2>
+        <p id="ddOverview"></p>
+      </div>
+      <h3 class="section-title">Who's who in the movie</h3>
+      <div id="ddTeams"></div>
+      <h3 class="section-title">How we got here</h3>
+      <ol class="setup" id="ddSetup"></ol>
+      <h3 class="section-title">Questions you'll probably have</h3>
+      <div id="ddFaq"></div>
+    </section>
+
+    <!-- WATCH GUIDE -->
+    <section class="panel" id="panel-watch">
+      <div class="filters" id="watchFilters">
+        <button class="filter active" data-w="speed">⚡ Speed run</button>
+        <button class="filter" data-w="essential">⭐ Essentials</button>
+        <button class="filter" data-w="release">🎞️ Release order</button>
+        <button class="filter" data-w="chrono">🧭 Story order</button>
+        <button class="filter" data-w="shows">📺 Shows</button>
+      </div>
+      <p class="small" id="watchNote"></p>
+      <div class="watch-list" id="watchList"></div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="panel" id="panel-quiz">
+      <div class="quiz-box" id="quizBox"></div>
+    </section>
+  </main>
+
+  <!-- detail / settings dialogs -->
+  <dialog id="detail"><button class="close" data-close>✕</button><div id="detailBody"></div></dialog>
+
+  <dialog id="settings">
+    <button class="close" data-close>✕</button>
+    <h2>Settings</h2>
+    <label>What should I call you?
+      <input id="nameInput" maxlength="30" placeholder="Your name">
+    </label>
+    <label>AI brain (for questions beyond my files)
+      <select id="aiMode">
+        <option value="auto">Auto: only when my files don't know</option>
+        <option value="always">Always: AI writes every answer, using my files</option>
+        <option value="off">Off: offline brain only</option>
+      </select>
+    </label>
+    <p class="small" id="aiStatus"></p>
+    <label class="row"><input type="checkbox" id="spoilerSafe"> Spoiler shield: blur key story moments until tapped</label>
+    <button class="primary" id="saveSettings">Save</button>
+  </dialog>
+
+  <dialog id="welcome">
+    <div class="welcome-inner">
+      <div class="logo big" aria-hidden="true"><span>F</span></div>
+      <h2 id="welcomeTitle">Hi, I'm FRIDAY 💚</h2>
+      <p id="welcomeNote">Your personal Marvel guide. Ask me anything about any character, movie, or multiverse madness before (or during) Avengers: Doomsday.</p>
+      <label>What should I call you?
+        <input id="welcomeName" maxlength="30" placeholder="Your name">
+      </label>
+      <button class="primary" id="welcomeGo">Let's go! ✨</button>
+    </div>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="data/characters_core.js"></script>
+  <script src="data/characters_cosmic.js"></script>
+  <script src="data/characters_multiverse.js"></script>
+  <script src="data/characters_doomsday.js"></script>
+  <script src="data/movies.js"></script>
+  <script src="data/series.js"></script>
+  <script src="data/concepts.js"></script>
+  <script src="data/doomsday.js"></script>
+  <script src="data/model.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
